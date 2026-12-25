@@ -17,6 +17,10 @@ This professional development portfolio explores the design of decision-support 
 | Team & Individual Leaderboards | Making recognition visible | Ranked views and period-based reporting |
 | Virtual Engagement Activities (Bingo, NPS Race and more) | Driving engagement across distributed teams | Browser-based gamification and configurable campaign concepts |
 
+## Coaching & Leadership Development
+
+**[Explore the OWN IT coaching cycle](https://jesseramthum-spec.github.io/Professional-Portfolio/coaching-leadership.html)** · A five-stage interactive fictional coaching scenario exploring how leaders set standards, employees own commitments, and empathy and evidence guide coaching responses. The example is illustrative and makes no claims of measured effectiveness or organization-wide adoption.
+
 ## Visual portfolio & interactive showcase
 
 **[Try the interactive showcase](https://jesseramthum-spec.github.io/Professional-Portfolio/)** · Six simplified workflows, with business purpose, scale opportunities, and original application screenshots below each demo.
