@@ -16,6 +16,42 @@ I design decision-support tools around real operational challenges: turning frag
 | Team & Individual Leaderboards | Making recognition visible | Ranked views and period-based reporting |
 | Team Bingo | Driving team engagement | Browser-based gamification prototype |
 
+## Visual portfolio & interactive showcase
+
+**[Explore the interactive portfolio demo](https://jesseramthum-spec.github.io/Professional-Portfolio/)** · [Downloadable standalone HTML](index.html)
+
+Try simplified, independent demonstrations of SQA/coaching prioritization, KPI target gaps, recognition raffles, leaderboards, and bingo. All data and identities are fictional. These visuals are **illustrative workflow mockups, not screenshots of the original applications**. The hosted demo does not include the original application implementation, employee data, customer data, or any production integration.
+
+### Strategic Quartile Analyzer and Coaching Pullout Planner
+
+A review queue illustrates how workstream filtering and observation sufficiency inform human decisions.
+
+![Illustrative SQA and coaching review workflow](sqa-coaching-preview.png)
+
+### Operational Intelligence Suite and KPI analysis
+
+A fictional scorecard demonstrates actuals, goals, and direction-aware gaps. This is an illustration, not an Excel run of the proprietary VBA module.
+
+![Illustrative operational intelligence scorecard](ois-kpi-preview.png)
+
+### Recognition & Raffle Manager
+
+An example draw illustrates eligible entries and distinct recipients. No actual rewards are issued.
+
+![Illustrative recognition and raffle workflow](raffle-preview.png)
+
+### Team and individual leaderboards
+
+Fictional rankings demonstrate how recognition standings can be communicated.
+
+![Illustrative team and individual leaderboard](leaderboard-preview.png)
+
+### Team Bingo
+
+A local, fictional card illustrates participation and bingo patterns without connecting the original multiplayer backend.
+
+![Illustrative Team Bingo board](team-bingo-preview.png)
+
 ## Selected case studies & demonstration walkthroughs
 
 All figures and identities below are entirely fictional, invented for the portfolio. These are explanatory walkthroughs, not live application screenshots, production results or measured ROI. Proprietary implementation details are not shown.
@@ -124,4 +160,4 @@ Recruiters and hiring managers are welcome to contact me through my GitHub profi
 
 ## Intellectual property and usage
 
-Copyright © 2026 Jesse Ramthum for original portfolio material. All rights reserved. This is a documentation-only portfolio; no application source code, actual business records, employee information or customer data is included. No license is granted to commercialize or reproduce proprietary software. Public documentation remains technically copyable. Any original software that is cleared for external storage is kept in private repositories, not published here.
+Copyright © 2026 Jesse Ramthum for original portfolio material. All rights reserved. This public portfolio contains case studies, illustrative visuals, and independent simplified demo code; no original application implementation, actual business records, employee information or customer data is included. No license is granted to commercialize or reproduce proprietary software. Public documentation and simplified demo code remain technically copyable. Any original software that is cleared for external storage is kept in private repositories, not published here.
