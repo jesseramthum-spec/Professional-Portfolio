@@ -9,48 +9,52 @@ I design decision-support tools around real operational challenges: turning frag
 | Project | Business problem | Technology / capability |
 | --- | --- | --- |
 | Operational Intelligence Suite (OIS) | Inconsistent quarterly reporting | Excel VBA, configurable scorecards, data validation |
+| Quarterly Performance Clusters | Adapt analysis to different metrics and program scorecards | Configurable metric mapping, targets, weights and performance cohort review |
 | Strategic Quartile Analyzer (SQA) | Prioritizing performance support | Browser-based analytics, configurable scoring, performance grouping |
 | Coaching Pullout Planner | Allocating limited coaching time | CSV/XLSX import, hierarchy mapping, queue and export |
 | KPI performance analysis | Turning performance gaps into action | Scorecards, trend interpretation and target-gap analysis |
 | Recognition & Raffle Manager | Managing recurring incentives | Browser-based dashboards, weighted draws, history and CSV export |
 | Team & Individual Leaderboards | Making recognition visible | Ranked views and period-based reporting |
-| Team Bingo | Driving team engagement | Browser-based gamification prototype |
+| Virtual Engagement Activities (Bingo, NPS Race and more) | Driving engagement across distributed teams | Browser-based gamification and configurable campaign concepts |
 
 ## Visual portfolio & interactive showcase
 
-**[Explore the interactive portfolio demo](https://jesseramthum-spec.github.io/Professional-Portfolio/)** · [Downloadable standalone HTML](index.html)
+**[Try the interactive showcase](https://jesseramthum-spec.github.io/Professional-Portfolio/)** · Six simplified workflows, with business purpose, scale opportunities, and original application screenshots below each demo.
 
-Try simplified, independent demonstrations of SQA/coaching prioritization, KPI target gaps, recognition raffles, leaderboards, and bingo. All data and identities are fictional. These visuals are **illustrative workflow mockups, not screenshots of the original applications**. The hosted demo does not include the original application implementation, employee data, customer data, or any production integration.
+All examples use fictional data. The images below are captured from the sanitized original applications or rendered from the actual quarterly workbook's layout using replacement values. The Bingo captures use an isolated offline test fixture; the quarterly workbook's VBA output has not been run here. No proprietary implementation, real employee data, client data, or production credentials appear in the public showcase.
 
-### Strategic Quartile Analyzer and Coaching Pullout Planner
+### Strategic Quartile Analyzer & Coaching Pullout Planner
+Built to translate performance observations into review queues, combining threshold-gated tiers, survey-volume checks, leadership mapping and skill/workstream filters. It could extend to additional programs with configurable goals, import mappings and manager-approved coaching capacity.
 
-A review queue illustrates how workstream filtering and observation sufficiency inform human decisions.
+![Actual SQA supervisor view with fictional data](actual-sqa-overview.png)
 
-![Illustrative SQA and coaching review workflow](sqa-coaching-preview.png)
+[View the actual prioritized coaching queue](actual-coaching-queue.png).
 
-### Operational Intelligence Suite and KPI analysis
+### Operational Intelligence Suite & Quarterly Performance Clusters
+A configurable quarterly analysis workflow designed to adapt to metrics on different programs and across industries. Metric mapping, targets, weighting, active/inactive metrics, and higher/lower-is-better direction let leaders align the analysis to different scorecards without rebuilding the workflow around a fixed KPI list. For wider deployment, add governed data import, validation, tenant-specific permissions and cluster review. The screenshot below is a sanitized render of the actual workbook configuration layout, not an executed Excel macro or production cluster result.
 
-A fictional scorecard demonstrates actuals, goals, and direction-aware gaps. This is an illustration, not an Excel run of the proprietary VBA module.
+![Original scorecard configuration worksheet with fictional targets and weights](actual-quarterly-config.png)
 
-![Illustrative operational intelligence scorecard](ois-kpi-preview.png)
+[View original metric mapping layout](actual-quarterly-metric-map.png) · [View synthetic raw-data layout](actual-quarterly-raw-sample.png).
 
 ### Recognition & Raffle Manager
+Built to organize eligible recognition entries, run draws with distinct winners, save results and export records. It could scale with campaign-specific eligibility rules, role-based controls, auditing and scheduled imports.
 
-An example draw illustrates eligible entries and distinct recipients. No actual rewards are issued.
+![Actual raffle management application with a saved fictional draw](actual-raffle.png)
 
-![Illustrative recognition and raffle workflow](raffle-preview.png)
+### Team & Individual Leaderboards
+Designed to communicate campaign results and leader standings. Configurable report periods and scoring settings can support multiple recognition programs; central publishing and scoped views are future scale requirements.
 
-### Team and individual leaderboards
+![Actual individual dashboard with fictional performance](actual-individual-leaderboard.png)
 
-Fictional rankings demonstrate how recognition standings can be communicated.
+[View the actual team leaderboard](actual-team-leaderboard.png).
 
-![Illustrative team and individual leaderboard](leaderboard-preview.png)
+### Virtual Engagement Activities
+A broader virtual engagement toolkit includes traditional number-based multiplayer Bingo, NPS Race-style performance milestones, and future event formats. The original Bingo prototype has host-controlled number calls, game codes, player cards and winner caps. The public demo uses an offline simplified example; scaling requires authenticated sessions, an approved real-time backend and auditable rules.
 
-### Team Bingo
+![Actual original Bingo player board in offline fictional test state](actual-bingo-player.png)
 
-A local, fictional card illustrates participation and bingo patterns without connecting the original multiplayer backend.
-
-![Illustrative Team Bingo board](team-bingo-preview.png)
+[View original Bingo host controls](actual-bingo-host.png).
 
 ## Selected case studies & demonstration walkthroughs
 
@@ -136,7 +140,7 @@ Example: two distinct winners may be selected in a draw; this table is fictional
 
 ### 6. Employee engagement applications
 
-Team and individual recognition leaderboards make campaign standings easier to communicate. A separate team-bingo prototype explores gamified participation.
+Team and individual recognition leaderboards make campaign standings easier to communicate. A virtual engagement toolkit includes traditional numeric Bingo, performance race concepts and future campaign formats.
 
 | Fictional rank | Team | Example points |
 | ---: | --- | ---: |
@@ -160,4 +164,4 @@ Recruiters and hiring managers are welcome to contact me through my GitHub profi
 
 ## Intellectual property and usage
 
-Copyright © 2026 Jesse Ramthum for original portfolio material. All rights reserved. This public portfolio contains case studies, illustrative visuals, and independent simplified demo code; no original application implementation, actual business records, employee information or customer data is included. No license is granted to commercialize or reproduce proprietary software. Public documentation and simplified demo code remain technically copyable. Any original software that is cleared for external storage is kept in private repositories, not published here.
+Copyright © 2026 Jesse Ramthum for original portfolio material. All rights reserved. This public portfolio contains case studies, synthetic-data screenshots of the original interfaces, and independent simplified demo code; no original application implementation, actual business records, employee information or customer data is included. No license is granted to commercialize or reproduce proprietary software. Public documentation and simplified demo code remain technically copyable. Any original software that is cleared for external storage is kept in private repositories, not published here.
