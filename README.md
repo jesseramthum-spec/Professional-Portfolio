@@ -2,7 +2,7 @@
 
 **MBA | Operations leadership | Operational intelligence | Workflow automation**
 
-I design decision-support tools around real operational challenges: turning fragmented reporting into actionable performance insights, allocating coaching time intelligently, and making employee recognition easier to administer.
+This professional development portfolio explores the design of decision-support tools around real operational challenges: turning fragmented reporting into actionable performance insights, allocating coaching time intelligently, and making employee recognition easier to administer.
 
 ## Project portfolio
 
@@ -160,7 +160,7 @@ Team and individual recognition leaderboards make campaign standings easier to c
 
 ## Contact
 
-Recruiters and hiring managers are welcome to contact me through my GitHub profile to discuss project design, demonstrations and operational leadership opportunities.
+I welcome conversations about operations analytics, continuous improvement, employee engagement and practical applications of technology. Connect with me through my GitHub profile.
 
 ## Intellectual property and usage
 
